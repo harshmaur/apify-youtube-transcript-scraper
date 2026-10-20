@@ -1,0 +1,20 @@
+{
+  "name": "apify-youtube-transcript-scraper",
+  "version": "1.0.0",
+  "description": "Read YouTube captions as text, timestamped segments, SRT or VTT through an Apify Actor, for videos, channels and playlists.",
+  "author": {
+    "name": "Harsh Maur",
+    "url": "https://github.com/harshmaur"
+  },
+  "homepage": "https://apify.com/harshmaur/youtube-transcript-scraper",
+  "repository": "https://github.com/harshmaur/apify-youtube-transcript-scraper",
+  "license": "MIT",
+  "keywords": [
+    "youtube",
+    "transcripts",
+    "captions",
+    "srt",
+    "apify",
+    "mcp"
+  ]
+}

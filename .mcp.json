@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "youtube-transcript-scraper": {
+      "type": "http",
+      "url": "https://mcp.apify.com/?tools=harshmaur/youtube-transcript-scraper"
+    }
+  }
+}

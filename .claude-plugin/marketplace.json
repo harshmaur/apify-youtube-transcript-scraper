@@ -1,0 +1,16 @@
+{
+  "name": "apify-youtube-transcript-scraper",
+  "owner": {
+    "name": "Harsh Maur"
+  },
+  "metadata": {
+    "description": "YouTube captions and transcript research for agents."
+  },
+  "plugins": [
+    {
+      "name": "apify-youtube-transcript-scraper",
+      "source": "./",
+      "description": "Read YouTube captions as text, timestamped segments, SRT or VTT through an Apify Actor, for videos, channels and playlists."
+    }
+  ]
+}
