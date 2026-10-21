@@ -45,7 +45,7 @@ This Actor returns captions and metadata. It does not download audio or video, s
 
 On Apify's Free plan, 1,000 successful transcripts cost $5. Paid-plan rates are $4.00 to $4.67 per 1,000. The default `maxVideos` is 50 per channel or playlist; explicitly supplied video links are all included.
 
-The registry manifest in this repo names `io.github.harshmaur/youtube-transcript-scraper`. External publication links will follow once approved.
+The hosted tool is published as [`io.github.harshmaur/youtube-transcript-scraper` in the official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.harshmaur/youtube-transcript-scraper).
 
 For product questions, use the [Actor Issues page](https://apify.com/harshmaur/youtube-transcript-scraper/issues).
 
