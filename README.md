@@ -1,4 +1,6 @@
 # YouTube Transcript Scraper — agent skill and hosted MCP
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-harshmaur-apify-youtube-transcript-scraper-de2dbce5/badge.svg)](https://www.tensorblock.co/mcp/servers/github-harshmaur-apify-youtube-transcript-scraper-de2dbce5)
+
 
 Bring YouTube captions into research, notes and video summaries with the [YouTube Transcript Scraper](https://apify.com/harshmaur/youtube-transcript-scraper) Apify Actor. Supply videos, channels or playlists and receive transcript text, timestamped segments, SRT or VTT, alongside video and channel metadata. Translation is optional.
 
